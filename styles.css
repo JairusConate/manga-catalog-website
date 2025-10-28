@@ -1,0 +1,104 @@
+/* General body styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f2e6d8;
+}
+/* Navigation bar styles */
+nav {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+nav h1 {
+    margin: 20px 0; /* Added margin for space */
+    font-size: 2.5em; /* Increased size */
+}
+/* Navigation form styles */
+nav form {
+    display: inline-block;
+}
+
+nav input[type="text"] {
+    padding: 5px;
+}
+
+nav button {
+    padding: 5px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+/* Sort container styles */
+.sort-container {
+    text-align: center;
+    margin: 20px 0;
+}
+/* Catalog styles */
+.catalog {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+/* Individual item styles */
+.item {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin: 10px;
+    width: 200px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.item:hover {
+    transform: scale(1.05);
+}
+/* Link styles within items */
+.item a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #333;
+}
+
+.item a:hover {
+    color: #007BFF;
+}
+/* Item image styles */
+.itemImage {
+    width: 20%; /* Adjust width to 80% of the container */
+    height: 60px; /* Smaller height */
+    object-fit: cover; /* Ensure the image covers the area without distortion */
+}
+/* Pagination styles */
+.pagination {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.pagination a {
+    margin: 0 5px;
+    padding: 5px 10px;
+    border: 1px solid #007BFF;
+    color: #007BFF;
+    text-decoration: none;
+}
+
+.pagination a.active {
+    background-color: #007BFF;
+    color: white;
+}
+
+.item-details {
+    text-align: center;
+    padding: 20px;
+}
+
+.itemImage {
+    max-width: 100%;
+    height: auto;
+}

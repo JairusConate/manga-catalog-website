@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+    <!-- Romance -->
+    <item>
+        <title>The Fragrant Flower Blooms with Dignity</title>
+        <author>Saka Mikami</author>
+        <genre>Romance</genre>
+        <releaseDate>2021</releaseDate>
+        <rating>8.7</rating>
+        <image>images/Flower.jpg</image>
+    </item>
+    <item>
+        <title>Kaguya-sama: Love is War</title>
+        <author>Aka Akasaka</author>
+        <genre>Romance</genre>
+        <releaseDate>2015</releaseDate>
+        <rating>9.1</rating>
+        <image>images/Kaguya-sama.jpg</image>
+    </item>
+    <!-- Action -->
+    <item>
+        <title>Jujutsu Kaisen</title>
+        <author>Gege Akutami</author>
+        <genre>Action</genre>
+        <releaseDate>2018</releaseDate>
+        <rating>8.6</rating> 
+        <image>images/Jujutsu_kaisen.jpg</image>
+    </item>
+    <item>
+        <title>DanDaDan</title>
+        <author>Yukinobu Tatsu</author>
+        <genre>Action</genre>
+        <releaseDate>2021</releaseDate>
+        <rating>8.9</rating>
+        <image>images/DanDaDan.jpg</image>
+    </item>
+    <item>
+        <title>One Piece</title>
+        <author>Eiichiro Oda</author>
+        <genre>Action</genre>
+        <releaseDate>1997</releaseDate>
+        <rating>9.8</rating>
+        <image>images/OnePiece.jpg</image>
+    </item>
+    <item>
+        <title>Sakamoto Days</title>
+        <author>Yuto Suzuki</author>
+        <genre>Action</genre>
+        <releaseDate>2020</releaseDate>
+        <rating>8.9</rating>
+        <image>images/Sakamoto.jpg</image>
+    </item>
+    <!-- Comedy -->
+    <item>
+        <title>Yotsuba to!</title>
+        <author>Kiyohiko Azuma</author>
+        <genre>Comedy</genre>
+        <releaseDate>2003</releaseDate>
+        <rating>10</rating>
+        <image>images/Yotsuba.jpg</image>
+    </item>
+    <item>
+        <title>Great Teacher Onizuka</title>
+        <author>Tooru Fujisawa</author>
+        <genre>Comedy</genre>
+        <releaseDate>1997</releaseDate>
+        <rating>9.9</rating>
+        <image>images/GTO.jpg</image>
+    </item>
+    <!-- Seinen -->
+    <item>
+        <title>Initial D</title>
+        <author>Shuichi Shigeno</author>
+        <genre>Seinen</genre>
+        <releaseDate>1995</releaseDate>
+        <rating>8</rating>
+        <image>images/InitialD.jpg</image>
+    </item>
+    <item>
+        <title>DragonBall</title>
+        <author>Akira Toriyama</author>
+        <genre>Seinen</genre> 
+        <releaseDate>1984</releaseDate>
+        <rating>9</rating>
+        <image>images/DB.jpg</image>
+    </item>
+    <item>
+        <title>One-Punch Man</title>
+        <author>Yusuke Murata, ONE</author>
+        <genre>Seinen</genre>
+        <releaseDate>2012</releaseDate>
+        <rating>9.4</rating>
+        <image>images/OnePunchMan.jpg</image>
+    </item>
+    <item>
+        <title>Goodnight Punpun</title>
+        <author>Inio Asano</author>
+        <genre>Seinen</genre>
+        <releaseDate>2013</releaseDate>
+        <rating>10</rating>
+        <image>images/Punpun.jpg</image>
+    </item>
+    <item>
+        <title>Kingdom</title>
+        <author>Yasuhisa Hara</author>
+        <genre>Seinen</genre>
+        <releaseDate>2006</releaseDate>
+        <rating>7</rating>
+        <image>images/Kindom.jpg</image>
+    </item>
+    <item>
+        <title>Vagabond</title>
+        <author>Takehiko Inoue</author>
+        <genre>Seinen</genre>
+        <releaseDate>1998</releaseDate>
+        <rating>9.6</rating>
+        <image>images/Vagabond.jpg</image>
+    </item>
+    <item>
+        <title>The Climber</title>
+        <author>Shin-ichi Sakamoto, Jiro Nitta</author>
+        <genre>Seinen</genre>
+        <releaseDate>2007</releaseDate>
+        <rating>9.3</rating>
+        <image>images/Climber.jpg</image>
+    </item>
+    <item>
+        <title>Berserk</title>
+        <author>Kentaro Miura</author>
+        <genre>Seinen</genre>
+        <releaseDate>1997</releaseDate>
+        <rating>10</rating>
+        <image>images/Berserk.jpg</image>
+    </item>
+    <!-- Detective/Mystery -->
+    <item>
+        <title>20th Century Boys</title>
+        <author>Naoki Urasawa</author>
+        <genre>Detective/Mystery</genre>
+        <releaseDate>1999</releaseDate>
+        <rating>6</rating>
+        <image>images/20CenturyBoys.jpg</image>
+    </item>
+    <!-- Horror -->
+    <item>
+        <title>Tomie</title>
+        <author>Junji Ito</author>
+        <genre>Horror</genre>
+        <releaseDate>1987</releaseDate>
+        <rating>6</rating>
+        <image>images/Tomie.jpg</image>
+    </item>
+    <item>
+        <title>Uzumaki</title>
+        <author>Junji Ito</author>
+        <genre>Horror</genre>
+        <releaseDate>1998</releaseDate>
+        <rating>7</rating>
+        <image>images/Uzumaki.jpg</image>
+    </item>
+    <item>
+        <title>Parasyte</title>
+        <author>Hitoshi Iwaaki</author>
+        <genre>Horror</genre>
+        <releaseDate>1989</releaseDate>
+        <rating>8.8</rating>
+        <image>images/Parasyte.jpg</image>
+    </item>
+</catalog>
